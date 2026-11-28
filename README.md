@@ -68,7 +68,7 @@ A simple ATM simulation that demonstrates basic banking operations and Java prog
 
 ## 🤝 Connect With Me
 
-- LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+- LinkedIn: [Connect with me](www.linkedin.com/in/mayana-muzaffar-khan-103645351)
 - GitHub: [@Muzaffar01857](https://github.com/Muzaffar01857)
 
 ---
